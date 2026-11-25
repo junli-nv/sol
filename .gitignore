@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+
+# Local credentials and generated session output
+inventory.ini
+.env
+.env.*
+batch-logs/
+sol_*.jsonl
+sol_*.jsonl.gz
+.sol-download-*
