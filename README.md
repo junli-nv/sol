@@ -703,3 +703,7 @@ python3 -m unittest tests.test_download -v
 - `force`：检测到占用后先提示，执行同一 BMC 的 `ipmitool sol deactivate`，成功后重新激活一次；原有控制台会被断开。
 
 此设置适用于控制台、命令执行和文件传输，包括控制台自动重连。凭据、cipher 等其他连接错误不会触发接管。每次连接最多接管一次；关闭失败或超时不会继续激活，重新激活仍占用则报告失败。控制台自动重连的外层重试仍受 `reconnect_attempts` 限制。
+
+## 许可证
+
+项目代码采用 [MIT 许可证](LICENSE)。第三方组件沿用各自的许可证。

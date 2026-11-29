@@ -691,3 +691,7 @@ The example inventory sets `sol_takeover=force` in `[sol:defaults]`: report the 
 - `force`: report the occupied console, run `ipmitool sol deactivate` against the same BMC, and retry activation once after successful deactivation. This disconnects the existing console.
 
 Applies to consoles, commands and file transfers, including console reconnects. Other activation errors never trigger takeover. Each connection attempt permits one takeover; failed or timed-out deactivation prevents reactivation. If activation is still busy, report failure. Outer console reconnect attempts remain bounded by `reconnect_attempts`.
+
+## License
+
+Project code is licensed under the [MIT License](LICENSE). Third-party components retain their respective licenses.
