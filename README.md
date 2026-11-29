@@ -1,5 +1,7 @@
 # IPMI SOL 命令执行
 
+通过 IPMI Serial over LAN 在 Linux 节点上执行命令、传输文件和管理 BMC 控制台。
+
 BMC 和 OS 的用户名、密码均可写入 inventory 的 `[all:vars]`、`[组名:vars]` 或节点行，继承顺序为全局 < 组 < 节点。配置完整后无需传入任何凭据参数，例如 `sol_exec --hosts node01 'hostname'`。`--bmc-user`、`--bmc-password`、`--os-user`、`--os-password` 仅用于临时覆盖；密码优先级为命令行 > 环境变量（`IPMI_PASSWORD` / `SOL_OS_PASSWORD`）> inventory。
 
 [中文](README.md) | [English](README.en.md)

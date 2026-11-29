@@ -1,5 +1,7 @@
 # IPMI SOL Command Execution
 
+Run commands, transfer files, and manage BMC consoles over IPMI Serial over LAN across Linux nodes.
+
 Both BMC and OS usernames/passwords can be stored in `[all:vars]`, `[GROUP:vars]` or node entries. Inheritance is global < group < node. With complete inventory credentials, no credential arguments are needed, e.g. `sol_exec --hosts node01 'hostname'`. The four credential CLI options are optional overrides. Password precedence is CLI > environment (`IPMI_PASSWORD` / `SOL_OS_PASSWORD`) > inventory.
 
 [中文](README.md) | [English](README.en.md)
