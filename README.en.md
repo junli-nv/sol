@@ -694,4 +694,4 @@ Applies to consoles, commands and file transfers, including console reconnects. 
 
 ## License
 
-Project code is licensed under the [MIT License](LICENSE). Third-party components retain their respective licenses.
+Project code is licensed under the [Apache License 2.0](LICENSE). Third-party components retain their respective licenses.

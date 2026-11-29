@@ -706,4 +706,4 @@ python3 -m unittest tests.test_download -v
 
 ## 许可证
 
-项目代码采用 [MIT 许可证](LICENSE)。第三方组件沿用各自的许可证。
+项目代码采用 [Apache-2.0 许可证](LICENSE)。第三方组件沿用各自的许可证。
